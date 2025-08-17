@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva de Laboratorio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h2>Institución Universitaria Colegio Mayor del Cauca</h2>
+            <h1>Sistema de control para el manejo de laboratorio de física y sistema embebidos</h1>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <h2>Registrar fecha y hora para separar el laboratorio</h2>
+            <form id="reservation-form">
+                <label for="name">Nombres y Apellidos del Docente:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="program">Programa Académico:</label>
+                <input type="text" id="program" name="program" required>
+                <label for="date">Fecha:</label>
+                <div id="calendar-header">
+                    <button id="prev-year">&lt;&lt;</button>
+                    <button id="prev-month">&lt;</button>
+                    <h3 id="month-name"></h3>
+                    <button id="next-month">&gt;</button>
+                    <button id="next-year">&gt;&gt;</button>
+                </div>
+                <div id="calendar"></div>
+                <label for="start-time">Hora de Inicio:</label>
+                <select id="start-time" name="start-time" required></select>
+                <label for="end-time">Hora de Finalización:</label>
+                <select id="end-time" name="end-time" required></select>
+                <button type="submit">Reservar</button>
+            </form>
+        </div>
+        
+        <div class="container">
+            <h2>Reservas Actuales</h2>
+            <ul id="reservations-list"></ul>
+        </div>
+    </main>
+    <footer></footer>
+    <script src="script.js"></script>
+</body>
+</html>

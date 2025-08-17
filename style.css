@@ -1,0 +1,171 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f0f2f5;
+    color: #333;
+}
+
+header {
+    background: #003366;
+    color: white;
+    padding: 1.5rem 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-bottom: 5px solid #ffc107;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+h2 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin: 0;
+    color: #ffc107;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 1rem;
+    font-weight: 600;
+    color: #003366;
+}
+
+input,
+select,
+button {
+    padding: 0.8rem;
+    margin-top: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #005c99;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border: none;
+    margin-top: 1.5rem;
+}
+
+button:hover {
+    background-color: #003366;
+}
+
+#calendar-container {
+    display: flex;
+    flex-direction: column;
+}
+
+#calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+#month-name {
+    text-align: center;
+    font-size: 1.5rem;
+    color: #003366;
+    margin: 0;
+}
+
+#calendar {
+    margin-top: 1rem;
+}
+
+#calendar table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#calendar th, #calendar td {
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#calendar th {
+    background-color: #003366;
+    color: white;
+}
+
+.calendar-day:hover {
+    background-color: #f0f2f5;
+}
+
+.calendar-day.selected {
+    background-color: #005c99;
+    color: white;
+    border-radius: 50%;
+}
+
+.calendar-day.reserved-day {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.calendar-day.reserved {
+    background-color: #e0e0e0;
+    color: #999;
+    cursor: not-allowed;
+}
+
+#reservations-list li {
+    background-color: #f9f9f9;
+    padding: 0.8rem;
+    border-left: 4px solid #ffc107;
+    margin-bottom: 0.5rem;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cancel-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+footer {
+    height: 20px;
+    background: linear-gradient(90deg, #003366 50%, #ffc107 50%);
+    margin-top: 2rem;
+}
